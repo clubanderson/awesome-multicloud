@@ -17,5 +17,6 @@ The goal is to build a categorized community-driven collection of very well-know
 - [OpenStack](https://www.openstack.org/) - Stack that provides common components for different clouds
 - [Serverless](https://github.com/serverless/multicloud) - Cloud agnostic serverless NodeJS handlers implementation
 - [Karmada](https://github.com/karmada-io/karmada) - Multi-Cloud, Multi-Cluster Kubernetes Orchestration
+- [KubeStellar Console](https://github.com/kubestellar/console) - CNCF Sandbox AI-powered multi-cluster Kubernetes dashboard with observability, GitOps workflows, and guided CNCF project installs across edge and cloud clusters
 - [OpenPitrix](https://github.com/openpitrix/openpitrix) - Web-based open-source system to package, deploy and manage different types of applications into multiple cloud environments
 - [Brainboard](https://www.brainboard.co) - Visually Design, Deploy & Manage modern cloud infrastructures starting from any Cloud Provider - AWS, GCP, Azure
